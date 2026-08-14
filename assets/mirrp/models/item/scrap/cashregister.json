@@ -165,12 +165,12 @@
 	],
 	"display": {
 		"thirdperson_righthand": {
-			"rotation": [67.5, 180, 0],
+			"rotation": [67.5, -180, 0],
 			"translation": [-5.5, 2.5, 4.75],
 			"scale": [0.8, 0.8, 0.8]
 		},
 		"thirdperson_lefthand": {
-			"rotation": [67.5, 180, 0],
+			"rotation": [67.5, -180, 0],
 			"translation": [-5.5, 2.5, 4.75],
 			"scale": [0.8, 0.8, 0.8]
 		},
