@@ -1,9 +1,9 @@
 {
   "pack": {
     "pack_format": 84,
-    "supported_formats": [64, 84],
-    "min_format": 64,
-    "max_format": 84,
-    "description": "SPM RP §av1.2.0 - 1.21.7-26.1.x§r\nLicense: §eCC BY-NC-SA 4.0§r"
+    "supported_formats": [63, 97],
+    "min_format": 63,
+    "max_format": 97,
+    "description": "SPM RP §av1.2.1 - 1.21.6-26.3§r\nLicense: §eCC BY-NC-SA 4.0§r"
   }
 }

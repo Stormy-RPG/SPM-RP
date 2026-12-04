@@ -33,7 +33,7 @@ Combines content from multiple historical server resource packs: **MRP**, **MIRR
 
 The full item list is available in the [document](https://docs.google.com/document/d/1wawDhK3q0TYNNQSxZZM0KMY7ksTF0p1AE2gV5J8gag0/edit?usp=sharing).
 
-> ⚠️ **Support for version 1.21.1 has been dropped.** Supported versions: **1.21.7 - 26.1.2**.
+> ⚠️ **Support for version 1.21.1 has been dropped.** Supported versions: **1.21.6 - 26.3**.
 
 ---
 
