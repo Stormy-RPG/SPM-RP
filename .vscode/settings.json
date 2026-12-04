@@ -1,0 +1,9 @@
+{
+    "explorer.compactFolders": false,
+    "files.associations": {
+        "*.mcmeta": "json"
+    },
+    "files.exclude": {
+        "**/__pycache__": true
+    }
+}

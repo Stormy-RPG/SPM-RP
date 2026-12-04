@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Check pack references",
+            "type": "shell",
+            "command": "python tools/check_refs.py",
+            "group": { "kind": "test", "isDefault": true },
+            "problemMatcher": {
+                "owner": "spmrp",
+                "fileLocation": ["relative", "${workspaceFolder}"],
+                "pattern": {
+                    "regexp": "^(ERROR|WARN)\\s+([^:]+):\\s+(.*)$",
+                    "severity": 1,
+                    "file": 2,
+                    "message": 3
+                }
+            }
+        },
+        {
+            "label": "Build release zip",
+            "type": "shell",
+            "command": "python tools/build.py",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        }
+    ]
+}
